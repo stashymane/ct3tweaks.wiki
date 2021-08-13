@@ -6,4 +6,4 @@ This is a small wiki about TAXI3.CFG that CT3CONFIG makes. The CT1CONFIG from Cr
 * > 10x04 = Shadows (00-01)
 
 The first numbers are offset.
-The numbers in bracets present the interval of numbers that are usable.
+The numbers in brackets present the interval of numbers that are usable.
